@@ -12,7 +12,7 @@ persist.vendor.audio.fpsop.game.effect=true
 persist.vendor.audio.game.effect.version=2
 persist.vendor.audio.induce_crash=false
 persist.vendor.audio.induce_crash_generic=false
-persist.vendor.audio.mi.perception=9
+persist.vendor.audio.mi.perception=2185
 persist.vendor.audio.spatializer.enable=false
 persist.vendor.audio.spf_restart=true
 ro.vendor.audio.algorithm.support=Fluence
@@ -116,7 +116,7 @@ ro.telephony.default_network=33,33
 persist.vendor.radio.dynamic_sar=1
 
 # Sensor
-persist.vendor.sensors.debug.hal_trigger_crash=true
+persist.vendor.sensors.debug.hal_trigger_ssr=true
 
 # SSR
 persist.vendor.ssr.restart_level=ALL_ENABLE

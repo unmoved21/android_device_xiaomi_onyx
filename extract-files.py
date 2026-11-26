@@ -88,6 +88,7 @@ blob_fixups: blob_fixups_user_type = {
         'odm/lib64/libadaptivehdr.so',
         'odm/lib64/libcolortempmode.so',
         'odm/lib64/libdither.so',
+        'odm/lib64/libdynamicelvss.so',
         'odm/lib64/libflatmode.so',
         'odm/lib64/libhistprocess.so',
         'odm/lib64/libmiBrightness.so',
@@ -415,6 +416,12 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed(
             'android.media.audio.common.types-V2-ndk.so',
             'android.media.audio.common.types-V3-ndk.so'
+    ),
+
+    'vendor/lib64/libdolbyui.so': blob_fixup()
+        .replace_needed(
+            'android.hardware.graphics.common-V5-ndk.so',
+            'android.hardware.graphics.common-V7-ndk.so'
     ),
 
     'vendor/lib64/vendor.libdpmframework.so': blob_fixup()

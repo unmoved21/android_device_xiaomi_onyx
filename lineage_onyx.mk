@@ -23,8 +23,8 @@ PRODUCT_SYSTEM_NAME := onyx_global
 PRODUCT_SYSTEM_DEVICE := onyx
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="onyx_global-user 16 BP2A.250605.031.A3 16OS3.1.260526.154531468.QCPEGL.S release-keys" \
-    BuildFingerprint=POCO/onyx_global/onyx:16/16OS3.1.260526.154531468.QCPEGL.S:user/release-keys \
+    BuildDesc="onyx_global-user 17 CP2A.260605.016 OS4.0.2.0.XOLMIXM release-keys" \
+    BuildFingerprint=POCO/onyx_global/onyx:17/CP2A.260605.016/17OS4.0.261119.233507133.QCPEGL.S:user/release-keys \
     DeviceName=$(PRODUCT_SYSTEM_DEVICE) \
     DeviceProduct=$(PRODUCT_SYSTEM_NAME)
 
