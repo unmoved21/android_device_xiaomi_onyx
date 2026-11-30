@@ -200,6 +200,7 @@ vendor.sys.rpmb_state u:object_r:vendor_payment_security_prop:s0
 persist.vendor.radio.imei u:object_r:vendor_deviceid_prop:s0
 persist.vendor.radio.meid u:object_r:vendor_deviceid_prop:s0
 ro.vendor.miui.build.region u:object_r:vendor_miui_region_prop:s0
+ro.vendor.miui.zones u:object_r:vendor_miui_region_prop:s0 exact string
 ro.vendor.miui.singlesim u:object_r:vendor_miui_singlesim_prop:s0
 ro.vendor.oem.boot_completed u:object_r:vendor_deviceid_prop:s0
 ro.vendor.oem.ctacode u:object_r:vendor_sno_prop:s0

@@ -318,6 +318,12 @@ blob_fixups: blob_fixups_user_type = {
             'libtinyxml2-v34.so'
     ),
 
+    'vendor/lib64/hw/libaudiocorehal.qti.so': blob_fixup()
+        .binary_regex_replace(
+            rb'\x00ro\.miui\.build\.region\x00',
+            b'\x00ro.vendor.miui.zones\x00',
+        ),
+
     (
         'vendor/lib64/libVoiceSdk.so',
         'vendor/lib64/libcapiv2uvvendor.so',
